@@ -1,0 +1,1 @@
+Replace with pattern assets (svg/png) if you want a stronger circuit/geometric overlay.

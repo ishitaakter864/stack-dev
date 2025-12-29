@@ -1,0 +1,7 @@
+Fonts used (Google Fonts)
+- Poppins (headings)
+- Inter (body)
+- Fira Code (mono)
+
+Loaded in index.html:
+https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap
